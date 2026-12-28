@@ -6,4 +6,14 @@ function makeChai(type: string, cups: number): void {
     console.log(`Making ${type} chai ${cups} cups.`);
 }
 
-makeChai("masala", 3);
+// makeChai("masala", 3);
+
+function createSandwich (order: {
+    type: string,
+    pieces: number, 
+    breadSize: "small" | "large"
+}): void {
+    console.log("Creating sandwich...");
+}
+
+createSandwich({type: "tandoori", pieces: 2, breadSize:"small"});
