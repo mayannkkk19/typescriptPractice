@@ -6,9 +6,32 @@ Object.defineProperty(exports, "__esModule", { value: true });
 function makeChai(type, cups) {
     console.log(`Making ${type} chai ${cups} cups.`);
 }
-makeChai("masala", 3);
+// makeChai("masala", 3);
 function createSandwich(order) {
     console.log("Creating sandwich...");
 }
-createSandwich({ type: "tandoori", pieces: 2, breadSize: "small" });
+// createSandwich({type: "tandoori", pieces: 2, breadSize:"small"});
+// optional and default parameters
+//
+// here, we have given an optional parameter in getInfoOptional
+// named type, it requires using a conditional statement to
+// get desired result
+function getInfoOptional(type) {
+    if (type) {
+        console.log(`Getting info of type: ${type}`);
+    }
+    else {
+        console.log("Getting info of type: Tech");
+    }
+}
+getInfoOptional("Car"); // Getting info of type: Car
+getInfoOptional(); // Getting info of type Tech
+// here, we have given a default parameter to getInfo
+// if no argument is passed into function calling,
+// it will simply fallback to "Tea", not much used in production.
+function getInfo(type = "Tea") {
+    console.log(`Getting info of type: ${type}`);
+}
+getInfo(); // Getting info of type: Tea
+getInfo("Coffee"); // Getting info of type: Coffee
 //# sourceMappingURL=functionTs.js.map
