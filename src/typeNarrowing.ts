@@ -14,6 +14,10 @@ function serveChai(msg?: string) {
 }
 
 function orderJuiceOfSize(size: "small" | "medium" | "large" | number) {
+    // it is mandatory to conditional check for types
+    // when using user defined type checking
+    // of variables
+
     if (size === "small") {
         return `Juice will be served in 100ml glass`;
     }
@@ -27,7 +31,8 @@ function orderJuiceOfSize(size: "small" | "medium" | "large" | number) {
     return `Serving juice in ${size} glasses of 100ml size`;
 }
 
-//type keyword
+// type keyword
+// defines alias for type checking, 
 
 type MasalaChai = { type: "masala", spiceLevel: number };
 type GingerChai = { type: "ginger", gingerAmount: number };
